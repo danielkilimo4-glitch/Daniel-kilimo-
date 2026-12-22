@@ -1,0 +1,222 @@
+<title>Daniel Kilimo</title>
+<meta name="claude:search" content="Luxury-styled personal portfolio and brand website for Daniel Kilimo, a digital marketing creator based in Kenya. Deep green and champagne gold one-page site with services, selected projects, pricing packages, a four-step process and contact details. Also known as a premium freelancer or personal brand portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Manrope:wght@400;500;600&display=swap">
+<style>
+/* Layout: a hushed dark-green page, one huge serif name, gold hairlines instead of boxes, generous empty space. */
+:root {
+  --bg: #07140f;
+  --surface: #0c1d16;
+  --fg: #efe9da;
+  --muted: #a3b2a8;
+  --gold: #d6b979;
+  --gold-dim: #8f7a4a;
+  --line: rgba(214, 185, 121, 0.24);
+  --glow: rgba(214, 185, 121, 0.13);
+  --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: radial-gradient(70% 520px at 85% 0, var(--glow), transparent 70%) no-repeat, var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.7;
+  padding-block: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 300; line-height: 1; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.label { font-size: .72rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+
+nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 26px; flex-wrap: wrap; }
+.mono { font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; letter-spacing: .12em; text-decoration: none; color: var(--gold); border: 1px solid var(--line); padding: 4px 12px 2px; }
+nav ul { display: flex; gap: 26px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+nav ul a { text-decoration: none; color: var(--muted); font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; font-weight: 500; }
+nav ul a:hover { color: var(--gold); }
+
+.hero { padding-block: clamp(56px, 12vw, 120px) clamp(56px, 10vw, 100px); }
+.hero h1 { font-size: clamp(3.6rem, 15vw, 9.5rem); letter-spacing: -.02em; margin-top: 22px; }
+.hero h1 em { font-style: italic; font-weight: 300; color: var(--gold); display: block; }
+.hero .lead { font-size: clamp(1.02rem, 2.4vw, 1.2rem); color: var(--muted); max-width: 34rem; margin-top: 34px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 38px; }
+.btn { display: inline-block; padding: 15px 30px; font-size: .74rem; letter-spacing: .24em; text-transform: uppercase; font-weight: 600; text-decoration: none; border: 1px solid var(--gold); }
+.btn.solid { background: var(--gold); color: #1a1405; }
+.btn.line { color: var(--gold); }
+.btn:hover { background: #e6cd96; color: #1a1405; }
+
+section { padding-block: clamp(52px, 9vw, 96px); border-top: 1px solid var(--line); }
+.head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 40px; }
+.head h2 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.head h2 em { font-style: italic; color: var(--gold); }
+
+.rows > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 10px 40px; padding-block: 28px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.rows > div:first-child { border-top: 1px solid var(--line); }
+.rows h3 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); font-weight: 500; }
+.rows p { color: var(--muted); max-width: 34rem; }
+
+.panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.panels > * { min-width: 0; }
+.panel { padding: 34px 30px 38px; border: 1px solid var(--line); background: linear-gradient(160deg, var(--surface), var(--bg)); }
+.panel h3 { font-size: 2.3rem; font-weight: 500; margin: 14px 0 14px; }
+.panel p { color: var(--muted); }
+
+.process { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.process li { padding: 28px 24px 8px 0; min-width: 0; }
+.process h3 { font-size: 1.9rem; font-style: italic; color: var(--gold); font-weight: 300; margin-bottom: 10px; }
+.process p { color: var(--muted); font-size: .95rem; }
+
+.contact .big { font-family: var(--font-display); font-size: clamp(2.4rem, 9vw, 5rem); font-weight: 300; line-height: 1.05; user-select: all; overflow-wrap: anywhere; }
+.contact dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 14px 30px; margin: 40px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
+.contact dt { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); padding-top: 4px; }
+.contact dd { margin: 0; user-select: all; overflow-wrap: anywhere; }
+.contact dd a { text-decoration: none; }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+.plans > * { min-width: 0; }
+.plan { padding: 34px 28px 36px; border: 1px solid var(--line); background: linear-gradient(160deg, var(--surface), var(--bg)); display: flex; flex-direction: column; gap: 10px; }
+.plan.featured { border-color: var(--gold); }
+.plan h3 { font-size: 2rem; font-weight: 500; }
+.price { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3rem); font-weight: 300; line-height: 1.05; margin-top: 8px; }
+.price small { font-family: var(--font-body); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
+.plan p { color: var(--muted); }
+.terms { margin-top: 28px; padding: 22px 26px; border: 1px solid var(--line); display: grid; gap: 6px; }
+.terms p { color: var(--muted); }
+.terms strong { color: var(--fg); font-weight: 600; }
+
+footer { padding-block: 36px 52px; border-top: 1px solid var(--line); color: var(--muted); font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+
+@media (max-width: 640px) {
+  .rows > div { grid-template-columns: minmax(0, 1fr); }
+  nav ul { gap: 18px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .hero > *:nth-child(2) { animation-delay: .08s; }
+  .hero > *:nth-child(3) { animation-delay: .16s; }
+  .hero > *:nth-child(4) { animation-delay: .24s; }
+  .btn { transition: background .25s, color .25s; }
+  @keyframes rise { from { transform: translateY(14px); } }
+}
+</style>
+
+<div class="wrap">
+  <nav>
+    <a class="mono" href="#top" aria-label="Daniel Kilimo, back to top">DK</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <p class="label">Digital marketing · Kenya</p>
+    <h1>Daniel <em>Kilimo</em></h1>
+    <p class="lead">Marketing for brands that want to look as good as they sell. Strategy, content and websites for Kenyan businesses and creators, built to turn attention into customers.</p>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Start a project</a>
+      <a class="btn line" href="https://instagram.com/loyal.dnl">@loyal.dnl</a>
+    </div>
+    <div class="meta"><span>Nairobi and online</span><span>Kenya first</span><span>Then worldwide</span></div>
+  </header>
+
+  <section id="services">
+    <div class="head">
+      <p class="label">Services</p>
+      <h2>What I <em>do</em></h2>
+    </div>
+    <div class="rows">
+      <div><h3>Social media growth</h3><p>Content plans, captions and reel scripts for Instagram and TikTok, written around what your customers already watch and share.</p></div>
+      <div><h3>Websites and landing pages</h3><p>Fast, mobile-first pages with a clear call to action, and M-Pesa payment options wherever you sell.</p></div>
+      <div><h3>Paid ads and campaigns</h3><p>Ad copy, audience targeting and plain-language reporting, so you see what each shilling brings back.</p></div>
+      <div><h3>AI marketing tools</h3><p>Dashboards and assistants that take hours out of content creation, replies and follow-ups.</p></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="head">
+      <p class="label">Projects</p>
+      <h2>Currently <em>building</em></h2>
+    </div>
+    <div class="panels">
+      <article class="panel">
+        <p class="label">In development</p>
+        <h3>Loyal DNL</h3>
+        <p>My marketing brand, growing into an AI-powered marketing platform with dashboards and M-Pesa and Stripe payments.</p>
+      </article>
+      <article class="panel">
+        <p class="label">Live project</p>
+        <h3>Loyal Clips</h3>
+        <p>A video clipping website with an AI assistant and a studio page where creators order clips. One plan, KES 150 a month.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="head">
+      <p class="label">Pricing</p>
+      <h2>Simple <em>packages</em></h2>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <p class="label">Starter</p>
+        <h3>Get started</h3>
+        <p class="price">KES 15,000<small>per month</small></p>
+        <p>For small businesses and creators building a steady online presence.</p>
+      </article>
+      <article class="plan featured">
+        <p class="label">Growth</p>
+        <h3>Scale up</h3>
+        <p class="price">KES 35,000<small>per month</small></p>
+        <p>For brands ready to grow faster with more content, more reach and more sales.</p>
+      </article>
+      <article class="plan">
+        <p class="label">Custom</p>
+        <h3>Built for you</h3>
+        <p class="price">From KES 60,000</p>
+        <p>For larger projects such as full websites, brand builds and AI marketing platforms.</p>
+      </article>
+    </div>
+    <div class="terms">
+      <p><strong>Website and brand projects:</strong> 50% upfront, 50% when the project is finished.</p>
+      <p><strong>Payment:</strong> M-Pesa. I send the payment details on WhatsApp once we agree the scope.</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="head">
+      <p class="label">Process</p>
+      <h2>How we <em>work</em></h2>
+    </div>
+    <ol class="process">
+      <li><h3>Talk</h3><p>You tell me about your business, your customers and your goal for the next three months.</p></li>
+      <li><h3>Plan</h3><p>I send a clear scope and a fixed price before any work starts.</p></li>
+      <li><h3>Build</h3><p>I make the content, pages or campaigns and share drafts early so you can react.</p></li>
+      <li><h3>Grow</h3><p>We review the numbers together and adjust whatever is not working.</p></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="head">
+      <p class="label">Contact</p>
+      <h2>Let's make something <em>worth looking at</em></h2>
+    </div>
+    <p class="big">0727 899 659</p>
+    <dl>
+      <dt>WhatsApp</dt><dd>0727 899 659</dd>
+      <dt>Email</dt><dd>danielkilimo4@gmail.com</dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/loyal.dnl">@loyal.dnl</a></dd>
+      <dt>Store</dt><dd><a href="https://whop.com/highclassgroup">whop.com/highclassgroup</a></dd>
+    </dl>
+  </section>
+
+  <footer><span>© 2026 Daniel Kilimo</span><span>Nairobi · Kenya</span></footer>
+</div>
